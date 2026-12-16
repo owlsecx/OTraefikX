@@ -44,11 +44,15 @@ OTraefikX is an offline, read-only Traefik v2/v3 configuration auditor that pars
 
 ## 🚀 Usage
 
-
 ```bash
-./OTraefikX --scan -f sarif -o traefik.sarif
-./OTraefikX --static /etc/traefik/traefik.yml --dynamic /etc/traefik/dynamic.yml
-./OTraefikX -r /mnt/image --fail-on high --json
+./OTraefikX --traefik /etc/traefik
+./OTraefikX --traefik traefik.yml --traefik dynamic/ --docker docker-compose.yml
+./OTraefikX --docker inspect.json
+./OTraefikX --caddy /etc/caddy/Caddyfile
+./OTraefikX --traefik /srv/edge --sarif -o otraefikx.sarif --min-severity medium --fail-on high
+./OTraefikX --list-rules --format md
+./OTraefikX --explain OTX-001
+./OTraefikX --template caddy > Caddyfile.hardened
 ./OTraefikX --demo
 ./OTraefikX --help
 ```
