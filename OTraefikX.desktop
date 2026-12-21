@@ -1,0 +1,12 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OTraefikX
+Comment=Offline Traefik & Caddy reverse-proxy configuration security auditor
+Exec=OTraefikX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OWeb;
+Keywords=traefik;caddy;reverse-proxy;tls;docker;audit;security;
+StartupNotify=true
