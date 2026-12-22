@@ -18,7 +18,7 @@
 
 ## 📌 Overview
 
-OTraefikX is an offline, read-only Traefik v2/v3 configuration auditor that parses static YAML/TOML and dynamic configuration, Docker-label providers and command-line flags with stdlib-only parsers. It flags the insecure API/dashboard, the Docker-socket provider, missing TLS options, weak entrypoints, exposed metrics and Let's Encrypt storage issues. Findings are mapped to CWE and MITRE ATT&CK, scored and graded, and exported as TXT, Markdown, JSON, CSV or SARIF.
+OTraefikX is an offline, read-only Traefik v2/v3 configuration auditor that parses static YAML/TOML and dynamic configuration, Docker-label providers and command-line flags with local parsers. It flags the insecure API/dashboard, the Docker-socket provider, missing TLS options, weak entrypoints, exposed metrics and Let's Encrypt storage issues. Findings are mapped to CWE and MITRE ATT&CK, scored and graded, and exported as TXT, Markdown, JSON, CSV or SARIF.
 
 ---
 
@@ -36,7 +36,7 @@ OTraefikX is an offline, read-only Traefik v2/v3 configuration auditor that pars
 ## ⚙️ Requirements
 
 - **Linux**
-- **Python 3.8+**, standard library only
+- **Python 3.8+**. Python 3.8–3.10 requires `tomli` (installed automatically by pip). For direct source use, run `python3 -m pip install "tomli>=1.1.0"` on those versions. Python 3.11+ uses the standard library.
 
 ## 📥 Install
 

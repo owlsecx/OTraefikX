@@ -7,7 +7,7 @@
 #   Website : owlsec.org
 #   Version : 1.0  — Professional Edition
 #   License : GPL-3.0
-#   Python  : 3.11+  (stdlib only — tomllib, json, re, argparse)
+#   Python  : 3.8+  (tomli on Python < 3.11)
 #
 #   Changelog v1.0
 #   ─────────────────────────────────────────────────────────

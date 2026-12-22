@@ -9,7 +9,7 @@
 #   Website : owlsec.org
 #   Version : 1.0  — Professional Edition
 #   License : GPL-3.0
-#   Python  : 3.11+  (stdlib only — tomllib, json, re, argparse)
+#   Python  : 3.8+  (tomli on Python < 3.11)
 #
 #   Changelog v1.0
 #   ─────────────────────────────────────────────────────────
@@ -31,7 +31,13 @@ from __future__ import annotations
 
 import argparse, base64, binascii, csv, difflib, io, ipaddress, json, os, re
 import concurrent.futures as cf
-import shutil, stat, sys, tempfile, textwrap, time, tomllib, traceback
+import shutil, stat, sys, tempfile, textwrap, time, traceback
+
+if sys.version_info >= (3, 11):
+    import tomllib
+else:
+    import tomli as tomllib
+
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
